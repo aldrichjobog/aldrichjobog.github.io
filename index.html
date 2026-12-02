@@ -4,24 +4,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Aldrich Jobog - BSIT Student and Aspiring IT Professional">
     <title>Aldrich Jobog | Portfolio</title>
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-    <nav class="navbar navbar-expand-lg fixed-top">
+    <nav class="navbar navbar-expand-lg">
         <div class="container">
             <a class="navbar-brand" href="#home">AJ<span>.</span></a>
 
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <i class="bi bi-list"></i>
             </button>
 
             <div class="collapse navbar-collapse" id="navbarNav">
@@ -37,58 +34,32 @@
         </div>
     </nav>
 
-    <section class="hero" id="home">
+    <section id="home" class="hero-section">
         <div class="container">
             <div class="row align-items-center">
-                <div class="col-lg-7">
-                    <span class="hero-label">
-                        <i class="bi bi-code-slash me-2"></i>
-                        Welcome to my portfolio
-                    </span>
+                <div class="col-lg-7 hero-content">
+                    <span class="hero-label"><span class="status-dot"></span> Welcome to my portfolio</span>
 
-                    <h1>
-                        Hi, I'm <span>Aldrich Jobog.</span>
-                        <br>
-                        Aspiring IT Professional
-                    </h1>
+                    <h1>Hi, I'm <span>Aldrich Jobog.</span><br>Aspiring IT Professional</h1>
 
                     <p class="hero-description">
-                        I am a fourth-year Bachelor of Science in Information Technology student
-                        passionate about technology, web development, and continuous learning.
-                        I enjoy exploring new technologies and creating projects that help me
-                        improve my technical and problem-solving skills.
+                        A fourth-year BSIT student passionate about technology, web development, and creating meaningful digital experiences. I enjoy learning new skills and turning ideas into functional projects.
                     </p>
 
                     <div class="hero-buttons">
-                        <a href="#projects" class="btn-primary-custom">
-                            View My Projects <i class="bi bi-arrow-right ms-2"></i>
-                        </a>
-
-                        <a href="mailto:aldrichjobog18@gmail.com?subject=Portfolio%20Inquiry" class="btn-outline-custom">
-                            Contact Me <i class="bi bi-envelope ms-2"></i>
-                        </a>
-
-                        <a href="resume.pdf" class="btn-outline-custom" download>
-                            Download My Resume <i class="bi bi-download ms-2"></i>
-                        </a>
+                        <a href="#projects" class="btn-primary-custom">View My Projects <i class="bi bi-arrow-up-right"></i></a>
+                        <a href="#contact" class="btn-outline-custom">Contact Me</a>
+                        <a href="resume.pdf" class="btn-outline-custom" download><i class="bi bi-download"></i> Download My Resume</a>
                     </div>
 
                     <div class="social-links">
-                        <a href="https://github.com/aldrichjobog" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-                            <i class="bi bi-github"></i>
-                        </a>
-
-                        <a href="https://facebook.com/aldrich.jobog" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
-                            <i class="bi bi-facebook"></i>
-                        </a>
-
-                        <a href="mailto:aldrichjobog18@gmail.com" aria-label="Email">
-                            <i class="bi bi-envelope-fill"></i>
-                        </a>
+                        <a href="https://github.com/aldrichjobog" target="_blank" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                        <a href="https://facebook.com/aldrich.jobog" target="_blank" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                        <a href="mailto:aldrichjobog18@gmail.com" aria-label="Email"><i class="bi bi-envelope"></i></a>
                     </div>
                 </div>
 
-                <div class="col-lg-5">
+                <div class="col-lg-5 hero-image-container">
                     <div class="hero-image-wrapper">
                         <img src="images/hero.png" alt="Aldrich Jobog" class="hero-image">
                     </div>
@@ -97,82 +68,49 @@
         </div>
     </section>
 
-    <section class="about-section" id="about">
+    <section id="about" class="section-padding">
         <div class="container">
-            <div class="text-center section-heading">
-                <p class="section-label">Get to know me</p>
-                <h2 class="section-title">About Me</h2>
-                <p class="section-description">
-                    A little introduction about my background, interests, and goals.
-                </p>
+            <div class="section-heading">
+                <span class="section-label">GET TO KNOW ME</span>
+                <h2 class="section-title">About <span>Me</span></h2>
+                <p class="section-description">A little introduction about who I am and what I do.</p>
             </div>
 
-            <div class="row g-4 align-items-stretch">
+            <div class="row g-4">
                 <div class="col-lg-7">
-                    <div class="about-card">
+                    <div class="about-card h-100">
                         <h4 class="card-heading">Who I Am</h4>
-
                         <p>
-                            Hello! I'm Aldrich Frances M. Jobog, a fourth-year Bachelor of Science
-                            in Information Technology student at Polytechnic University of the
-                            Philippines - Sto. Tomas Campus.
+                            I am a Bachelor of Science in Information Technology student with an interest in web development, software development, and modern technologies.
                         </p>
-
                         <p>
-                            I am interested in web development, programming, and modern
-                            technologies. Through my academic activities and personal projects,
-                            I continue to develop my skills in designing, building, and improving
-                            digital solutions.
+                            Throughout my academic journey, I have worked on different projects that helped me improve my technical skills, problem-solving abilities, and creativity. I am always willing to learn, explore new technologies, and gain experience that will help me grow as an IT professional.
                         </p>
-
-                        <p>
-                            As an aspiring IT professional, I am willing to learn, adapt to new
-                            environments, and gain experience that will help me grow personally
-                            and professionally.
-                        </p>
-
-                        <a href="#contact" class="btn-primary-custom mt-3">
-                            Let's Connect <i class="bi bi-arrow-right ms-2"></i>
-                        </a>
                     </div>
                 </div>
 
                 <div class="col-lg-5">
-                    <div class="about-card">
+                    <div class="about-card h-100">
                         <h4 class="card-heading">Personal Information</h4>
 
                         <div class="info-item">
                             <i class="bi bi-person"></i>
-                            <span>Aldrich Frances M. Jobog</span>
+                            <div><span>Name</span><p>Aldrich Frances M. Jobog</p></div>
                         </div>
 
                         <div class="info-item">
                             <i class="bi bi-mortarboard"></i>
-                            <span>BS Information Technology</span>
-                        </div>
-
-                        <div class="info-item">
-                            <i class="bi bi-building"></i>
-                            <span>PUP - Sto. Tomas Campus</span>
+                            <div><span>Course</span><p>Bachelor of Science in Information Technology</p></div>
                         </div>
 
                         <div class="info-item">
                             <i class="bi bi-geo-alt"></i>
-                            <span>Philippines</span>
+                            <div><span>Location</span><p>Philippines</p></div>
                         </div>
 
                         <div class="info-item">
                             <i class="bi bi-envelope"></i>
-                            <a href="mailto:aldrichjobog18@gmail.com">
-                                aldrichjobog18@gmail.com
-                            </a>
-                        </div>
-
-                        <div class="info-item">
-                            <i class="bi bi-github"></i>
-                            <a href="https://github.com/aldrichjobog" target="_blank" rel="noopener noreferrer">
-                                github.com/aldrichjobog
-                            </a>
+                            <div><span>Email</span><p>aldrichjobog18@gmail.com</p></div>
                         </div>
                     </div>
                 </div>
@@ -180,130 +118,62 @@
         </div>
     </section>
 
-    <section id="skills">
+    <section id="skills" class="section-padding">
         <div class="container">
-            <div class="text-center section-heading">
-                <p class="section-label">What I work with</p>
-                <h2 class="section-title">My Skills</h2>
-                <p class="section-description">
-                    Technologies and tools I have explored through my studies and projects.
-                </p>
+            <div class="section-heading">
+                <span class="section-label">WHAT I WORK WITH</span>
+                <h2 class="section-title">My <span>Skills</span></h2>
+                <p class="section-description">Technologies and tools I have learned and used in my projects.</p>
             </div>
 
             <div class="row g-4">
-                <div class="col-md-6 col-lg-4">
-                    <div class="skill-card">
-                        <div class="skill-icon"><i class="bi bi-code-slash"></i></div>
-                        <h5>HTML & CSS</h5>
-                        <p>Building and styling responsive web pages using HTML and CSS.</p>
-                    </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="skill-card"><i class="bi bi-code-slash"></i><h5>HTML & CSS</h5><p>Web Structure and Styling</p></div>
                 </div>
-
-                <div class="col-md-6 col-lg-4">
-                    <div class="skill-card">
-                        <div class="skill-icon"><i class="bi bi-bootstrap"></i></div>
-                        <h5>Bootstrap</h5>
-                        <p>Creating responsive layouts and user interfaces using Bootstrap.</p>
-                    </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="skill-card"><i class="bi bi-bootstrap"></i><h5>Bootstrap</h5><p>Responsive Web Design</p></div>
                 </div>
-
-                <div class="col-md-6 col-lg-4">
-                    <div class="skill-card">
-                        <div class="skill-icon"><i class="bi bi-filetype-js"></i></div>
-                        <h5>JavaScript</h5>
-                        <p>Learning programming fundamentals and adding interactivity to websites.</p>
-                    </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="skill-card"><i class="bi bi-filetype-js"></i><h5>JavaScript</h5><p>Interactive Web Development</p></div>
                 </div>
-
-                <div class="col-md-6 col-lg-4">
-                    <div class="skill-card">
-                        <div class="skill-icon"><i class="bi bi-terminal"></i></div>
-                        <h5>Python</h5>
-                        <p>Practicing programming logic, problem-solving, and basic application development.</p>
-                    </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="skill-card"><i class="bi bi-filetype-py"></i><h5>Python</h5><p>Basic Programming</p></div>
                 </div>
-
-                <div class="col-md-6 col-lg-4">
-                    <div class="skill-card">
-                        <div class="skill-icon"><i class="bi bi-git"></i></div>
-                        <h5>Git & GitHub</h5>
-                        <p>Managing project files, tracking changes, and publishing web projects.</p>
-                    </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="skill-card"><i class="bi bi-git"></i><h5>Git & GitHub</h5><p>Version Control</p></div>
                 </div>
-
-                <div class="col-md-6 col-lg-4">
-                    <div class="skill-card">
-                        <div class="skill-icon"><i class="bi bi-palette"></i></div>
-                        <h5>Figma</h5>
-                        <p>Exploring interface design, wireframes, and website prototypes.</p>
-                    </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="skill-card"><i class="bi bi-vector-pen"></i><h5>Figma</h5><p>UI/UX Design</p></div>
                 </div>
-
-                <div class="col-md-6 col-lg-4">
-                    <div class="skill-card">
-                        <div class="skill-icon"><i class="bi bi-database"></i></div>
-                        <h5>Database Fundamentals</h5>
-                        <p>Understanding database concepts, data organization, and basic SQL operations.</p>
-                    </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="skill-card"><i class="bi bi-database"></i><h5>Database</h5><p>Database Fundamentals</p></div>
                 </div>
-
-                <div class="col-md-6 col-lg-4">
-                    <div class="skill-card">
-                        <div class="skill-icon"><i class="bi bi-cpu"></i></div>
-                        <h5>Modern AI</h5>
-                        <p>Exploring artificial intelligence concepts and practical AI applications.</p>
-                    </div>
-                </div>
-
-                <div class="col-md-6 col-lg-4">
-                    <div class="skill-card">
-                        <div class="skill-icon"><i class="bi bi-window"></i></div>
-                        <h5>Office Applications</h5>
-                        <p>Using productivity tools for documents, spreadsheets, and presentations.</p>
-                    </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="skill-card"><i class="bi bi-robot"></i><h5>Modern AI</h5><p>AI Fundamentals</p></div>
                 </div>
             </div>
         </div>
     </section>
 
-    <section class="projects-section" id="projects">
+    <section id="projects" class="section-padding">
         <div class="container">
-            <div class="text-center section-heading">
-                <p class="section-label">My recent work</p>
-                <h2 class="section-title">Featured Projects</h2>
-                <p class="section-description">
-                    A collection of academic and personal web development projects.
-                </p>
+            <div class="section-heading">
+                <span class="section-label">MY RECENT WORK</span>
+                <h2 class="section-title">Featured <span>Projects</span></h2>
+                <p class="section-description">Some of the projects I have developed throughout my learning journey.</p>
             </div>
 
             <div class="row g-4">
-
                 <div class="col-md-6 col-lg-4">
                     <div class="project-card">
                         <img src="images/Iphone4.png" alt="iPhone 17 Pro Website" class="project-image">
-
                         <div class="project-content">
                             <h5>iPhone 17 Pro Website</h5>
-
-                            <p>
-                                A product-inspired website showcasing the iPhone 17 Pro
-                                through a modern layout, product information, and visual elements.
-                            </p>
-
-                            <div class="project-tags">
-                                <span>HTML</span>
-                                <span>CSS</span>
-                                <span>Bootstrap</span>
-                            </div>
-
+                            <p>A responsive product showcase website inspired by Apple's design, featuring product information and a modern user interface.</p>
+                            <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span></div>
                             <div class="project-actions">
-                                <a href="https://aldrichjobog.github.io/Iphone-17-Pro/" target="_blank" rel="noopener noreferrer" class="project-link">
-                                    View Project <i class="bi bi-arrow-up-right ms-1"></i>
-                                </a>
-
-                                <a href="https://github.com/aldrichjobog/Iphone-17-Pro" target="_blank" rel="noopener noreferrer" class="project-link source-link">
-                                    <i class="bi bi-github me-1"></i> Source Code
-                                </a>
+                                <a href="https://aldrichjobog.github.io/Iphone-17-Pro/" target="_blank" class="project-link">View Project <i class="bi bi-arrow-up-right"></i></a>
+                                <a href="https://github.com/aldrichjobog/Iphone-17-Pro" target="_blank" class="project-link source-link">Source Code <i class="bi bi-github"></i></a>
                             </div>
                         </div>
                     </div>
@@ -312,29 +182,13 @@
                 <div class="col-md-6 col-lg-4">
                     <div class="project-card">
                         <img src="images/tokyo1 (1).jpeg" alt="Tokyo Website" class="project-image">
-
                         <div class="project-content">
                             <h5>Tokyo Website</h5>
-
-                            <p>
-                                A travel-inspired website featuring Tokyo, Japan, with
-                                information and visual content presented in a responsive design.
-                            </p>
-
-                            <div class="project-tags">
-                                <span>HTML</span>
-                                <span>CSS</span>
-                                <span>Bootstrap</span>
-                            </div>
-
+                            <p>A travel-inspired website showcasing Tokyo, Japan, with visual content and information presented through a responsive layout.</p>
+                            <div class="project-tags"><span>HTML</span><span>CSS</span><span>Bootstrap</span><span>JavaScript</span></div>
                             <div class="project-actions">
-                                <a href="https://aldrichjobog.github.io/WD-A05/" target="_blank" rel="noopener noreferrer" class="project-link">
-                                    View Project <i class="bi bi-arrow-up-right ms-1"></i>
-                                </a>
-
-                                <a href="https://github.com/aldrichjobog/WD-A05" target="_blank" rel="noopener noreferrer" class="project-link source-link">
-                                    <i class="bi bi-github me-1"></i> Source Code
-                                </a>
+                                <a href="https://aldrichjobog.github.io/WD-A05/" target="_blank" class="project-link">View Project <i class="bi bi-arrow-up-right"></i></a>
+                                <a href="https://github.com/aldrichjobog/WD-A05" target="_blank" class="project-link source-link">Source Code <i class="bi bi-github"></i></a>
                             </div>
                         </div>
                     </div>
@@ -343,29 +197,13 @@
                 <div class="col-md-6 col-lg-4">
                     <div class="project-card">
                         <img src="images/activity3.png" alt="One Piece Gallery" class="project-image">
-
                         <div class="project-content">
                             <h5>One Piece Gallery</h5>
-
-                            <p>
-                                A themed image gallery featuring characters from One Piece,
-                                designed to organize visual content in an engaging layout.
-                            </p>
-
-                            <div class="project-tags">
-                                <span>HTML</span>
-                                <span>CSS</span>
-                                <span>JavaScript</span>
-                            </div>
-
+                            <p>An image gallery dedicated to One Piece, featuring character visuals and a structured layout for browsing images.</p>
+                            <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
                             <div class="project-actions">
-                                <a href="https://aldrichjobog.github.io/Gallery/" target="_blank" rel="noopener noreferrer" class="project-link">
-                                    View Project <i class="bi bi-arrow-up-right ms-1"></i>
-                                </a>
-
-                                <a href="https://github.com/aldrichjobog/Gallery" target="_blank" rel="noopener noreferrer" class="project-link source-link">
-                                    <i class="bi bi-github me-1"></i> Source Code
-                                </a>
+                                <a href="https://aldrichjobog.github.io/Gallery/" target="_blank" class="project-link">View Project <i class="bi bi-arrow-up-right"></i></a>
+                                <a href="https://github.com/aldrichjobog/Gallery" target="_blank" class="project-link source-link">Source Code <i class="bi bi-github"></i></a>
                             </div>
                         </div>
                     </div>
@@ -374,123 +212,72 @@
                 <div class="col-md-6 col-lg-4">
                     <div class="project-card">
                         <img src="images/league-of-legends.png" alt="League of Legends API Gallery" class="project-image">
-
                         <div class="project-content">
                             <h5>League of Legends API Gallery</h5>
-
-                            <p>
-                                An interactive League of Legends gallery that uses the Data Dragon API
-                                to display champion information, images, and other game-related details.
-                            </p>
-
-                            <div class="project-tags">
-                                <span>HTML</span>
-                                <span>CSS</span>
-                                <span>JavaScript</span>
-                                <span>REST API</span>
-                            </div>
-
+                            <p>A gallery that uses the League of Legends Data Dragon API to retrieve and display game-related information and champion assets.</p>
+                            <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>REST API</span></div>
                             <div class="project-actions">
-                                <a href="https://aldrichjobog.github.io/API-Gallery/" target="_blank" rel="noopener noreferrer" class="project-link">
-                                    View Project <i class="bi bi-arrow-up-right ms-1"></i>
-                                </a>
-
-                                <a href="https://github.com/aldrichjobog/API-Gallery" target="_blank" rel="noopener noreferrer" class="project-link source-link">
-                                    <i class="bi bi-github me-1"></i> Source Code
-                                </a>
+                                <a href="https://aldrichjobog.github.io/API-Gallery/" target="_blank" class="project-link">View Project <i class="bi bi-arrow-up-right"></i></a>
+                                <a href="https://github.com/aldrichjobog/API-Gallery" target="_blank" class="project-link source-link">Source Code <i class="bi bi-github"></i></a>
                             </div>
                         </div>
                     </div>
                 </div>
-
             </div>
         </div>
     </section>
 
-    <section id="education">
+    <section id="education" class="section-padding">
         <div class="container">
-            <div class="text-center section-heading">
-                <p class="section-label">My academic background</p>
-                <h2 class="section-title">Education</h2>
-                <p class="section-description">
-                    My educational journey and current academic background.
-                </p>
+            <div class="section-heading">
+                <span class="section-label">MY ACADEMIC BACKGROUND</span>
+                <h2 class="section-title">My <span>Education</span></h2>
+                <p class="section-description">My educational journey and current academic background.</p>
             </div>
 
-            <div class="row justify-content-center">
-                <div class="col-lg-8">
-                    <div class="education-card">
-                        <span class="education-date">2022 - Present</span>
-
-                        <h5 class="mt-3">Bachelor of Science in Information Technology</h5>
-
-                        <p class="mb-2">
-                            Polytechnic University of the Philippines - Sto. Tomas Campus
-                        </p>
-
-                        <p class="mb-0">
-                            Currently a fourth-year student developing knowledge and skills
-                            in programming, web development, information systems, and
-                            emerging technologies.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="contact-section" id="contact">
-        <div class="container">
-            <div class="contact-card text-center">
-                <p class="section-label">Get in touch</p>
-
-                <h2 class="section-title">Let's Work Together</h2>
-
-                <p class="mb-4">
-                    I am open to learning opportunities, collaborations, and entry-level
-                    opportunities where I can apply my knowledge and continue developing
-                    my skills. Feel free to reach out through email or connect with me online.
-                </p>
-
-                <a href="mailto:aldrichjobog18@gmail.com?subject=Portfolio%20Inquiry" class="btn-primary-custom mb-4">
-                    <i class="bi bi-envelope me-2"></i>
-                    Send Me an Email
-                </a>
-
+            <div class="education-card">
+                <div class="education-icon"><i class="bi bi-mortarboard"></i></div>
                 <div>
-                    <a href="mailto:aldrichjobog18@gmail.com" class="contact-email">
-                        aldrichjobog18@gmail.com
-                    </a>
-                </div>
-
-                <div class="social-links justify-content-center">
-                    <a href="https://github.com/aldrichjobog" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-                        <i class="bi bi-github"></i>
-                    </a>
-
-                    <a href="https://facebook.com/aldrich.jobog" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
-                        <i class="bi bi-facebook"></i>
-                    </a>
-
-                    <a href="mailto:aldrichjobog18@gmail.com" aria-label="Email">
-                        <i class="bi bi-envelope-fill"></i>
-                    </a>
+                    <span class="education-date">2022 – Present</span>
+                    <h4>Bachelor of Science in Information Technology</h4>
+                    <p>Polytechnic University of the Philippines – Sto. Tomas Campus</p>
+                    <span class="education-status">Fourth-Year Student</span>
                 </div>
             </div>
         </div>
     </section>
 
-    <footer>
+    <section id="contact" class="section-padding">
         <div class="container">
-            <div class="footer-content">
-                <p>© <span id="currentYear"></span> Aldrich Jobog. All Rights Reserved.</p>
-                <p>Designed and developed by <a href="#home">Aldrich Jobog</a></p>
+            <div class="section-heading">
+                <span class="section-label">LET'S CONNECT</span>
+                <h2 class="section-title">Get In <span>Touch</span></h2>
+                <p class="section-description">Have a question, opportunity, or project in mind? Feel free to reach out.</p>
             </div>
+
+            <div class="contact-card">
+                <div class="contact-icon"><i class="bi bi-envelope-paper"></i></div>
+                <h3>Let's Work Together</h3>
+                <p>I am open to learning opportunities, collaborations, and connecting with people in the tech community.</p>
+                <a href="mailto:aldrichjobog18@gmail.com" class="btn-primary-custom">Send Me an Email <i class="bi bi-arrow-up-right"></i></a>
+
+                <div class="contact-socials">
+                    <a href="https://github.com/aldrichjobog" target="_blank"><i class="bi bi-github"></i> GitHub</a>
+                    <a href="https://facebook.com/aldrich.jobog" target="_blank"><i class="bi bi-facebook"></i> Facebook</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <a class="footer-brand" href="#home">AJ<span>.</span></a>
+            <p>© <span id="currentYear"></span> Aldrich Jobog. All rights reserved.</p>
+            <a href="#home" class="back-to-top">Back to top <i class="bi bi-arrow-up"></i></a>
         </div>
     </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     <script src="script.js"></script>
-
 </body>
 </html>
