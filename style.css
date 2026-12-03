@@ -297,7 +297,8 @@ a {
 .skill-card,
 .project-card,
 .education-card,
-.contact-card {
+.contact-card,
+.certificate-card {
     background: var(--card);
     border: 1px solid var(--border);
     border-radius: var(--radius-md);
@@ -474,6 +475,175 @@ a {
 
 .source-link {
     color: var(--muted);
+}
+
+#certifications {
+    background: var(--bg);
+}
+
+.certificate-card {
+    height: 100%;
+    overflow: hidden;
+    transition: 0.3s ease;
+}
+
+.certificate-card:hover {
+    transform: translateY(-7px);
+    border-color: rgba(56, 189, 248, 0.4);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+.certificate-preview {
+    min-height: 290px;
+    padding: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(145deg, #1e293b, #26364d);
+}
+
+.certificate-paper {
+    width: 100%;
+    max-width: 310px;
+    aspect-ratio: 1.414 / 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 17px 20px;
+    color: #1e293b;
+    background: #f8fafc;
+    border: 5px double #c5a45b;
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25);
+    text-align: center;
+}
+
+.certificate-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 5px;
+    color: #64748b;
+    font-size: 0.48rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.certificate-top i {
+    color: #b18b3c;
+    font-size: 1.25rem;
+}
+
+.certificate-main {
+    padding: 5px 0;
+}
+
+.certificate-small-title {
+    display: block;
+    color: #64748b;
+    font-size: 0.47rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 8px;
+}
+
+.certificate-main h3 {
+    color: #172033;
+    font-size: clamp(0.85rem, 2vw, 1.15rem);
+    line-height: 1.3;
+    font-weight: 800;
+    margin-bottom: 9px;
+}
+
+.certificate-line {
+    width: 45%;
+    height: 2px;
+    margin: 0 auto 8px;
+    background: #c5a45b;
+}
+
+.certificate-main p {
+    color: #64748b;
+    font-size: 0.52rem;
+    margin-bottom: 4px;
+}
+
+.certificate-provider {
+    color: #334155;
+    font-size: 0.57rem;
+    font-weight: 700;
+}
+
+.certificate-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #64748b;
+    font-size: 0.45rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.certificate-bottom i {
+    color: #b18b3c;
+    font-size: 1rem;
+}
+
+.certificate-content {
+    padding: 25px;
+}
+
+.certificate-category {
+    display: inline-block;
+    color: var(--accent);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    margin-bottom: 8px;
+}
+
+.certificate-info h4 {
+    color: var(--white);
+    font-size: 1.15rem;
+    font-weight: 700;
+    line-height: 1.4;
+    margin-bottom: 10px;
+}
+
+.certificate-info p {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--muted);
+    font-size: var(--text-xs);
+    margin-bottom: 20px;
+}
+
+.certificate-info p i {
+    color: #22c55e;
+    font-size: 1rem;
+}
+
+.certificate-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    width: 100%;
+    min-height: 46px;
+    padding: 11px 15px;
+    color: white;
+    background: var(--primary);
+    border: 1px solid var(--primary);
+    border-radius: var(--radius-sm);
+    font-size: var(--text-sm);
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.certificate-button:hover {
+    color: white;
+    background: #2563eb;
+    transform: translateY(-2px);
 }
 
 .education-card {
@@ -681,6 +851,15 @@ a {
         min-height: auto;
     }
 
+    .certificate-preview {
+        min-height: 260px;
+        padding: 22px;
+    }
+
+    .certificate-content {
+        padding: 22px;
+    }
+
     .education-card {
         padding: 25px;
     }
@@ -734,6 +913,19 @@ a {
 
     .project-actions {
         justify-content: flex-start;
+    }
+
+    .certificate-preview {
+        min-height: 230px;
+        padding: 18px;
+    }
+
+    .certificate-paper {
+        padding: 13px 15px;
+    }
+
+    .certificate-content {
+        padding: 20px;
     }
 
     .education-card {
